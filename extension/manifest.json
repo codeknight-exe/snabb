@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Snabb Integration",
+  "version": "0.2.0",
+  "description": "Adds 'Download with Snabb' to the right-click menu and intercepts browser downloads.",
+  "permissions": ["downloads", "cookies", "storage", "contextMenus", "notifications"],
+  "host_permissions": ["http://127.0.0.1/*", "<all_urls>"],
+  "icons": {
+    "32": "icons/32x32.png",
+    "128": "icons/128x128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Snabb",
+    "default_icon": {
+      "32": "icons/32x32.png",
+      "128": "icons/128x128.png"
+    }
+  }
+}

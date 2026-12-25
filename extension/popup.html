@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Snabb</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="title">Snabb</div>
+      <span id="status" class="badge offline">Offline</span>
+    </div>
+
+    <label class="toggle-row">
+      <span>Intercept browser downloads</span>
+      <input id="enabled" type="checkbox" />
+    </label>
+
+    <div class="field">
+      <label for="port">Bridge Port</label>
+      <input id="port" type="number" min="1" max="65535" value="17892" />
+    </div>
+
+    <div class="field">
+      <label for="token">Bridge Token</label>
+      <input id="token" type="password" placeholder="Paste from Snabb Settings" />
+    </div>
+
+    <button id="save" type="button">Save Settings</button>
+    <div id="msg" class="msg"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -63,7 +63,7 @@ impl PositionalWriter {
         let err_clone = error_slot.clone();
 
         std::thread::Builder::new()
-            .name("boltget-writer".to_string())
+            .name("snabb-writer".to_string())
             .spawn(move || {
                 #[cfg(not(windows))]
                 let mut file = file;

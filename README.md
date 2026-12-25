@@ -6,7 +6,7 @@ Fast, lightweight, open-source multi-connection download manager for Windows bui
 
 - **True Parallel HTTP/1.1 Engine** — Opens up to 32 independent TCP sockets (`.http1_only()` + `TCP_NODELAY`) to bypass per-connection server limits and avoid HTTP/2 single-socket head-of-line blocking.
 - **Dynamic Work-Stealing** — When a worker finishes early, it splits the largest remaining active segment in half (`4 MiB` min threshold, up to `256` total splits) and immediately helps finish slow chunks.
-- **High-Throughput Disk Writer** — Dedicated `boltget-writer` OS thread behind a bounded `64 MiB` RAM disk-cache queue with Windows `FSCTL_SET_SPARSE` to avoid NTFS `FO_SYNCHRONOUS_IO` lock contention and VDL zero-filling.
+- **High-Throughput Disk Writer** — Dedicated `snabb-writer` OS thread behind a bounded `64 MiB` RAM disk-cache queue with Windows `FSCTL_SET_SPARSE` to avoid NTFS `FO_SYNCHRONOUS_IO` lock contention and VDL zero-filling.
 - **Crash-Safe Pause & Resume** — Persists exact byte offsets per segment in embedded SQLite (WAL mode).
 - **IDM-Style Download File Info** — Auto-probes filename, size, MIME type, and range support; supports category routing, batch URL lists, and custom `Referer` / `Cookies` / `User-Agent` headers.
 - **Zero-Extension Clipboard Monitor** — Toggleable monitor that detects copied direct download links from any browser (Chrome, Brave, Edge, Firefox) and pops up the download dialog automatically.

@@ -16,8 +16,8 @@ import {
   RotateCcw,
   Settings,
   Trash2,
-  Zap,
 } from "lucide-react";
+import snabbLogo from "./assets/logo.png";
 import { AddUrlModal } from "./components/AddUrlModal";
 import { SegmentVisualizer } from "./components/SegmentVisualizer";
 import { SettingsModal } from "./components/SettingsModal";
@@ -272,9 +272,11 @@ export default function App() {
       {/* Top Bar */}
       <header className="glass-panel flex items-center justify-between border-x-0 border-t-0 px-6 py-3.5">
         <div className="flex items-center gap-3">
-          <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#0A84FF]/15 text-[#0A84FF] ring-1 ring-[#0A84FF]/30">
-            <Zap className="h-4 w-4 fill-current" />
-          </div>
+          <img
+            src={snabbLogo}
+            alt="Snabb"
+            className="h-9 w-9 rounded-xl ring-1 ring-white/15"
+          />
           <div>
             <h1 className="text-[15px] font-semibold tracking-[-0.025em] text-white">
               Snabb
